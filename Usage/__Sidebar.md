@@ -2,6 +2,9 @@
 [Experimental Design](Experimental-Design)  
 **Usage**  
 &nbsp;&nbsp;[Requirements](#requirements)  
-&nbsp;&nbsp;[Record](#record)  
-&nbsp;&nbsp;[Process](#process)  
+&nbsp;&nbsp;[Commands](#commands)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Record](#record)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Required Arguments](#required-arguments)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Optional Arguments](#optional-arguments)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Process](#process)  
 [FAQ](FAQ)  
