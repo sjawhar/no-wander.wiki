@@ -1,5 +1,6 @@
 [Overview](Home)  
 [Experimental Design](Experimental-Design)  
+[Model Design](Model-Design)  
 [Usage](Usage)  
 **FAQ**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Why Meditation?](#why-meditation)  

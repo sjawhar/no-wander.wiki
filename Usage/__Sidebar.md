@@ -1,5 +1,6 @@
 [Overview](Home)  
 [Experimental Design](Experimental-Design)  
+[Model Design](Model-Design)  
 **Usage**  
 &nbsp;&nbsp;[Requirements](#requirements)  
 &nbsp;&nbsp;[Commands](#commands)  
