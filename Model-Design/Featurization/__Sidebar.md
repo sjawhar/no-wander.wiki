@@ -1,0 +1,12 @@
+[**< Back**](Model-Design)  
+**Featurization**  
+&nbsp;&nbsp;[Overview](#overview)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Centering and scaling](#centering-and-scaling)  
+&nbsp;&nbsp;&nbsp;&nbsp;[EEG-specific features](#eeg-specific-features)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Time domain](#time-domain)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Frequency domain](#frequency-domain)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Correlation](#correlation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Graph theory](#graph-theory)  
+&nbsp;&nbsp;[References](#references)  
+[LSTM](LSTM)  
+[Reinforced Attention](Reinforced-Attention)  
