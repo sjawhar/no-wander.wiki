@@ -12,4 +12,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Train](#train)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Required Arguments](#required-arguments)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Optional Arguments](#optional-arguments)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Usage Notes](#usage-notes)  
 [FAQ](FAQ)  
