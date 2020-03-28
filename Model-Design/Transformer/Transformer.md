@@ -17,7 +17,7 @@ In sequence-to-sequence tasks, these attention layers are organized in an encode
 
 However, as ours is a classification task, we omit the decoder and instead pass the encoded sequence through a small fully-connected network to produce a binary output.
 
-[[resources/transormer-clf.png]]
+[[resources/transformer-clf.png]]
 
 ## References
 1. [Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. In *Advances in neural information processing systems* (pp. 5998-6008).](http://papers.nips.cc/paper/7181-attention-is-all-you-need)
