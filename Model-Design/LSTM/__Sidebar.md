@@ -8,3 +8,4 @@
 &nbsp;&nbsp;[Hyperparameter Search](#hyperparameter-search)  
 &nbsp;&nbsp;[References](#references)  
 [Reinforced Attention](Reinforced-Attention)  
+[Transformer](Transformer)  

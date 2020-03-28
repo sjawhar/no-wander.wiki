@@ -10,3 +10,4 @@
 &nbsp;&nbsp;[References](#references)  
 [LSTM](LSTM)  
 [Reinforced Attention](Reinforced-Attention)  
+[Transformer](Transformer)  
