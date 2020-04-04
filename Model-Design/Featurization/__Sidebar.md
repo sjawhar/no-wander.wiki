@@ -1,4 +1,5 @@
 [**< Back**](Model-Design)  
+[Attention](Attention)  
 **Featurization**  
 &nbsp;&nbsp;[Overview](#overview)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Centering and scaling](#centering-and-scaling)  
@@ -9,5 +10,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Graph theory](#graph-theory)  
 &nbsp;&nbsp;[References](#references)  
 [LSTM](LSTM)  
-[Reinforced Attention](Reinforced-Attention)  
-[Transformer](Transformer)  

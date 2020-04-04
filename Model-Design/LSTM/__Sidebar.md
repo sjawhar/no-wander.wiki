@@ -1,4 +1,5 @@
 [**< Back**](Model-Design)  
+[Attention](Attention)  
 [Featurization](Featurization)  
 **LSTM**  
 &nbsp;&nbsp;[Overview](#overview)  
@@ -7,5 +8,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[LSTM with Engineered Features](#lstm-with-engineered-features)  
 &nbsp;&nbsp;[Hyperparameter Search](#hyperparameter-search)  
 &nbsp;&nbsp;[References](#references)  
-[Reinforced Attention](Reinforced-Attention)  
-[Transformer](Transformer)  
